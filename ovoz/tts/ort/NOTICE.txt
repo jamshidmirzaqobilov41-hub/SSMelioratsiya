@@ -1,0 +1,1 @@
+onnxruntime-web 1.23.2 (ort.wasm.min.js, ort-wasm-simd-threaded.mjs/.wasm), MIT License, Copyright (c) Microsoft Corporation. https://github.com/microsoft/onnxruntime

@@ -1,0 +1,3 @@
+openpyxl
+gapiring==0.2.1
+tokenizers<1

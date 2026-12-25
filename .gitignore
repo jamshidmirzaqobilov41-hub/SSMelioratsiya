@@ -1,0 +1,15 @@
+# Maxfiy: token, AI kaliti, ruxsat ro'yxati
+.env
+token.txt
+ruxsat.txt
+ruxsat.yangi
+
+# Rasmiy o'lchov ma'lumotlari ochiq omborga qo'yilmaydi
+*.xlsx
+*.xls
+*.csv
+
+.venv/
+.idea/
+.claude/
+__pycache__/
